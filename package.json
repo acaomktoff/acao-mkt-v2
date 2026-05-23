@@ -1,13 +1,41 @@
 {
   "name": "acao-mkt-backend",
   "version": "1.0.0",
-  "description": "Ação MKT Offline — Backend",
-  "main": "server.js",
+  "description": "API Backend — Ação MKT Offline",
+  "main": "dist/server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev":   "node server.js"
+    "dev":   "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "lint":  "eslint src --ext .ts"
   },
-  "engines": {
-    "node": ">=18.0.0"
+  "dependencies": {
+    "express":               "^4.18.2",
+    "cors":                  "^2.8.5",
+    "helmet":                "^7.1.0",
+    "express-rate-limit":    "^7.1.5",
+    "@supabase/supabase-js": "^2.39.3",
+    "firebase-admin":        "^12.0.0",
+    "jsonwebtoken":          "^9.0.2",
+    "multer":                "^1.4.5-lts.1",
+    "zod":                   "^3.22.4",
+    "dayjs":                 "^1.11.10",
+    "dotenv":                "^16.4.1",
+    "bullmq":                "^5.1.6",
+    "ioredis":               "^5.3.2",
+    "puppeteer":             "^21.11.0",
+    "winston":               "^3.11.0",
+    "express-async-errors":  "^3.1.1",
+    "uuid":                  "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/express":        "^4.17.21",
+    "@types/cors":           "^2.8.17",
+    "@types/jsonwebtoken":   "^9.0.5",
+    "@types/multer":         "^1.4.11",
+    "@types/uuid":           "^9.0.7",
+    "@types/node":           "^20.11.5",
+    "typescript":            "^5.3.3",
+    "tsx":                   "^4.7.0"
   }
 }
